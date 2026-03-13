@@ -1,0 +1,38 @@
+{
+  "2025-06-05": [
+    {
+      "filename": "bloody_red.jpg",
+      "color": "Red - Hematuria, infection, stones",
+      "h": 5.0,
+      "s": 203.0,
+      "v": 151.0,
+      "memo": ""
+    },
+    {
+      "filename": "brown_hepatitis.jpg",
+      "color": "Brown - Liver issues, muscle breakdown",
+      "h": 20.0,
+      "s": 218.0,
+      "v": 90.0,
+      "memo": ""
+    },
+    {
+      "filename": "brown_hepatitis.jpg",
+      "color": "Brown - Liver issues, muscle breakdown",
+      "h": 20.0,
+      "s": 218.0,
+      "v": 90.0,
+      "memo": ""
+    }
+  ],
+  "2025-06-06": [
+    {
+      "filename": "brown_hepatitis.jpg",
+      "color": "Brown - Liver issues, muscle breakdown",
+      "h": 20.0,
+      "s": 218.0,
+      "v": 90.0,
+      "memo": ""
+    }
+  ]
+}
